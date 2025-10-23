@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nome": "Teste",
+    "descricao": "teste de produto",
+    "preco": 141,
+    "quantidade": 98
+  },
+  {
+    "id": 2,
+    "nome": "Teste",
+    "descricao": "teste de produto",
+    "preco": 45,
+    "quantidade": 133
+  },
+  {
+    "id": 1761156359,
+    "nome": "teste",
+    "descricao": "teste teste",
+    "preco": 13.0,
+    "quantidade": 29
+  },
+  {
+    "id": 1761157980,
+    "nome": "banana",
+    "descricao": "banana nanica",
+    "preco": 5.99,
+    "quantidade": 80
+  }
+]

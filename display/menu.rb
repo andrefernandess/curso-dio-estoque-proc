@@ -1,9 +1,9 @@
 require_relative 'operacoes_de_tela'
-require_relative '../core/cadastro_produto'
-require_relative '../core/listar_produtos'
-require_relative '../core/retirar_estoque'
+require_relative 'servicos/cadastro_produto'
+require_relative 'servicos/listar_produtos'
+require_relative 'servicos/retirar_estoque'
 
-def iniciar_menu(produtos = [])
+def iniciar_menu()
     loop do
         puts "Escolha uma das opções abaixo:"
         puts "1 - Cadastrar produto"
@@ -15,11 +15,11 @@ def iniciar_menu(produtos = [])
 
         case opcao
         when 1
-           cadastrar_produto(produtos)
+           cadastrar_produto()
         when 2
-            listar_produtos(produtos)
+            listar_produtos()
         when 3
-            retirar_estoque(produtos)
+            retirar_estoque()
         when 4
             mensagem("Saindo...", true, 3)
             exit

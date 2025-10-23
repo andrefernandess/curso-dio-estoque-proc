@@ -18,7 +18,7 @@ def get_table(produtos)
     table = Terminal::Table.new do |t|
         t.headings = ['ID', 'Nome', 'Quantidade']
         produtos.each do |p|
-            t.add_row [p[:id], p[:nome], p[:quantidade]]
+            t.add_row [p.id, p.nome, p.quantidade]
         end
     end
 
@@ -29,7 +29,7 @@ def get_full_table(produtos)
     table = Terminal::Table.new do |t|
         t.headings = ['ID', 'Nome', 'Descrição', 'Preço', 'Quantidade']
         produtos.each do |p|
-            t.add_row [p[:id], p[:nome], p[:descricao], p[:preco], p[:quantidade]]
+            t.add_row [p.id, p.nome, p.descricao, p.preco, p.quantidade]
         end
     end
 

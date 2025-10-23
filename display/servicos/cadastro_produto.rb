@@ -1,6 +1,7 @@
-require_relative '../display/operacoes_de_tela'
+require_relative '../operacoes_de_tela'
+require_relative '../../dominio/servicos/produto_servico'
 
-def cadastrar_produto(produtos)
+def cadastrar_produto
     limpar_tela
     mensagem("Cadastro de produto", timer = 0, is_timer = false)
     mensagem("--------------------------------", timer = 0, is_timer = false)
@@ -25,12 +26,15 @@ def cadastrar_produto(produtos)
 
     limpar_tela
 
-    produtos << {
-        id: Time.now.to_i, 
-        nome: nome, 
-        preco: preco,
-        quantidade: quantidade,
-        descricao: descricao
-    }
+    p = Produto.new ({
+        "id" => Time.now.to_i, 
+        "nome" => nome, 
+        "preco" => preco,
+        "quantidade" => quantidade,
+        "descricao" => descricao
+    })
+
+    ProdutoServico.adicionar(p)
+
     mensagem("Produto cadastrado com sucesso!", timer = 3, is_timer = true)
 end
